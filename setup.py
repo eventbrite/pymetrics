@@ -22,7 +22,9 @@ def readme():
 
 
 install_requires = [
-    'attrs>=17.4,<22',
+    # attrs 26.1.0 is the newest tested on Python 3.9; attrs has made
+    # backwards-incompatible changes in minor releases, so keep a tested ceiling.
+    'attrs>=17.4,<27',
     'conformity>=1.26.9,!=1.27.0,<2.0',
     'enum34;python_version<"3.4"',
     'six',
